@@ -49,16 +49,16 @@ GOOGLE_MAPS_SEARCH_URL = (
 )
 
 # ---------------------------------------------------------------------------
-# Editable Contact Details (leave blank until clinic supplies real details)
+# Editable Contact Details
 # ---------------------------------------------------------------------------
-PHONE_NUMBER_DIGITS = ""  # e.g., "+91XXXXXXXXXX"
-PHONE_DISPLAY = "[Add Clinic Phone Number]"
+PHONE_NUMBER_DIGITS = "+919623448535"  # e.g., "+91XXXXXXXXXX"
+PHONE_DISPLAY = "+91 96234 48535"
 
-WHATSAPP_NUMBER_DIGITS = ""  # Digits only with country code, e.g., "91XXXXXXXXXX"
-WHATSAPP_DISPLAY = "[Add WhatsApp Number]"
+WHATSAPP_NUMBER_DIGITS = "919623448535"  # Digits only with country code, e.g., "91XXXXXXXXXX"
+WHATSAPP_DISPLAY = "+91 96234 48535"
 
-EMAIL_ADDRESS = ""  # e.g., "clinic@example.com"
-EMAIL_DISPLAY = "[Add Clinic Email Address]"
+EMAIL_ADDRESS = "dr.manjugawai41@gmail.com"  # e.g., "clinic@example.com"
+EMAIL_DISPLAY = "dr.manjugawai41@gmail.com"
 
 CLINIC_TIMINGS = "[Update Clinic Timings in config.py]"
 

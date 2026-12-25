@@ -1735,8 +1735,8 @@ def _render_location_and_contact(show_booking_cta: bool = True, key_suffix: str 
           <p class="section-kicker">Visit &amp; Connect</p>
           <h2 class="section-title">Clinic Location &amp; Contact</h2>
           <p class="section-desc">
-            Located in Avdoot Nagar, Nagpur, Maharashtra. Update the clinic's verified
-            street address, phone number, email, and timings in <code>config.py</code>.
+            Located in Avdoot Nagar, Nagpur, Maharashtra. Reach out directly by phone,
+            WhatsApp, or email, or submit an appointment request online.
           </p>
         </div>
         """
@@ -1774,7 +1774,17 @@ def _render_location_and_contact(show_booking_cta: bool = True, key_suffix: str 
 
     with col_info:
         phone_val = config.PHONE_DISPLAY
+        phone_html = (
+            f'<a href="tel:{_esc(config.PHONE_NUMBER_DIGITS)}" style="color:inherit;text-decoration:none;">{_esc(phone_val)}</a>'
+            if config.PHONE_NUMBER_DIGITS.strip()
+            else _esc(phone_val)
+        )
         email_val = config.EMAIL_DISPLAY
+        email_html = (
+            f'<a href="mailto:{_esc(config.EMAIL_ADDRESS)}" style="color:inherit;text-decoration:none;">{_esc(email_val)}</a>'
+            if config.EMAIL_ADDRESS.strip()
+            else _esc(email_val)
+        )
         wa_message = (
             f"Hello {config.CLINIC_NAME}, I would like to inquire about booking a consultation."
         )
@@ -1801,14 +1811,14 @@ def _render_location_and_contact(show_booking_cta: bool = True, key_suffix: str 
                 <div class="info-ico">{_svg("phone", "ico")}</div>
                 <div>
                   <p class="info-label">Phone</p>
-                  <p class="info-val">{_esc(phone_val)}</p>
+                  <p class="info-val">{phone_html}</p>
                 </div>
               </div>
               <div class="info-item">
                 <div class="info-ico">{_svg("mail", "ico")}</div>
                 <div>
                   <p class="info-label">Email</p>
-                  <p class="info-val">{_esc(email_val)}</p>
+                  <p class="info-val">{email_html}</p>
                 </div>
               </div>
               <div class="info-item">
@@ -1851,7 +1861,7 @@ def _render_footer() -> None:
               <p class="footer-text">{_esc(config.LOCATION_FULL)}</p>
             </div>
             <div>
-              <p class="footer-heading">Contact Placeholders</p>
+              <p class="footer-heading">Contact Details</p>
               <p class="footer-text">Phone: {_esc(config.PHONE_DISPLAY)}</p>
               <p class="footer-text">Email: {_esc(config.EMAIL_DISPLAY)}</p>
               <p class="footer-text">Timings: {_esc(config.CLINIC_TIMINGS)}</p>

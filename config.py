@@ -5,13 +5,14 @@ street address, clinic timings, and Google review links before going live.
 Do NOT store passwords or secret keys in this file.
 """
 
+import os
 from pathlib import Path
 from typing import Dict, List
 
 BASE_DIR = Path(__file__).resolve().parent
 ASSETS_DIR = BASE_DIR / "assets"
-DATA_DIR = BASE_DIR / "data"
-DATABASE_PATH = DATA_DIR / "clinic_appointments.db"
+DATA_DIR = Path(os.environ.get("DATA_DIR", str(BASE_DIR / "data")))
+DATABASE_PATH = Path(os.environ.get("DATABASE_PATH", str(DATA_DIR / "clinic_appointments.db")))
 
 DOCTOR_IMAGE_PATH = ASSETS_DIR / "doctor_placeholder.jpg"
 CLINIC_BANNER_PATH = ASSETS_DIR / "clinic_banner.jpg"

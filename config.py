@@ -51,16 +51,16 @@ GOOGLE_MAPS_SEARCH_URL = (
 # ---------------------------------------------------------------------------
 # Editable Contact Details
 # ---------------------------------------------------------------------------
-PHONE_NUMBER_DIGITS = "+919623448535"  # e.g., "+91XXXXXXXXXX"
-PHONE_DISPLAY = "+91 96234 48535"
+PHONE_NUMBER_DIGITS = "+919623448537"  # e.g., "+91XXXXXXXXXX"
+PHONE_DISPLAY = "+91 96234 48537"
 
-WHATSAPP_NUMBER_DIGITS = "919623448535"  # Digits only with country code, e.g., "91XXXXXXXXXX"
-WHATSAPP_DISPLAY = "+91 96234 48535"
+WHATSAPP_NUMBER_DIGITS = "919623448537"  # Digits only with country code, e.g., "91XXXXXXXXXX"
+WHATSAPP_DISPLAY = "+91 96234 48537"
 
 EMAIL_ADDRESS = "dr.manjugawai41@gmail.com"  # e.g., "clinic@example.com"
 EMAIL_DISPLAY = "dr.manjugawai41@gmail.com"
 
-CLINIC_TIMINGS = "[Update Clinic Timings in config.py]"
+CLINIC_TIMINGS = "9:00 AM – 10:00 PM"
 
 # ---------------------------------------------------------------------------
 # Google Reviews Links (supply actual clinic URLs once available)
@@ -90,15 +90,14 @@ GENDER_OPTIONS: List[str] = [
     "Prefer not to say",
 ]
 
-# General preference windows so no clinic timings are invented prematurely.
-# Replace with exact consultation hours in config.py once confirmed.
+# Verified clinic timings: 9:00 AM – 10:00 PM (exact slot confirmed by clinic)
 PREFERRED_TIME_WINDOWS: List[str] = [
-    "Early Morning (Preferred)",
-    "Mid-Morning (Preferred)",
-    "Afternoon (Preferred)",
-    "Early Evening (Preferred)",
-    "Evening (Preferred)",
-    "Flexible — Clinic to Advise",
+    "9:00 AM – 11:00 AM",
+    "11:00 AM – 1:00 PM",
+    "1:00 PM – 4:00 PM",
+    "4:00 PM – 7:00 PM",
+    "7:00 PM – 10:00 PM",
+    "Flexible (9:00 AM – 10:00 PM)",
 ]
 
 TRUST_INDICATORS: List[Dict[str, str]] = [

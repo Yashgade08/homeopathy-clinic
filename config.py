@@ -27,6 +27,10 @@ DOCTOR_NAME = "Dr. Manju Gawai"
 TAGLINE = "Natural Care. Personal Attention. Healthier Living."
 EXPERIENCE_BADGE = "10+ Years of Experience"
 
+# Public site URL & optional Google Search Console verification token
+SITE_URL = os.environ.get("SITE_URL", "https://dr-manju-gawai-clinic.up.railway.app").rstrip("/")
+GOOGLE_SITE_VERIFICATION = os.environ.get("GOOGLE_SITE_VERIFICATION", "").strip()
+
 # ---------------------------------------------------------------------------
 # Location (Avdoot Nagar, Nagpur — update street details when ready)
 # ---------------------------------------------------------------------------
